@@ -21,5 +21,4 @@ A React component that displays job listings in a clean, responsive card layout.
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/JobCards.git
-cd DYNAMIC-CARDS
+git clone https://github.com/JatinSarwa10/dynamic-job-cards-component.git
